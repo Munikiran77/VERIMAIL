@@ -2,13 +2,14 @@ services:
   - type: web
     name: verimail-api
     runtime: python
+    branch: backend
     plan: free
-    buildCommand: pip install -r requirements-api.txt && python -m src.train_model
-    startCommand: uvicorn api:app --host 0.0.0.0 --port $PORT
+    buildCommand: pip install -r requirements-api.txt
+    startCommand: python -m uvicorn api:app --host 0.0.0.0 --port $PORT
     healthCheckPath: /api/health
     envVars:
       - key: PYTHON_VERSION
-        value: 3.12.7
+        value: 3.14.10
       # Set your secret API key securely in the Render dashboard (never commit it):
       - key: VERIMAIL_API_KEY
         sync: false
