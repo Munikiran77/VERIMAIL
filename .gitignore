@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.env.*
+data/scan_history.db
+data/*.db-journal
+data/*.db-wal
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+"""BankShield AI core package."""
